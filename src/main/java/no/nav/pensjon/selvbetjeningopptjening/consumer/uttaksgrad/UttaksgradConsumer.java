@@ -31,7 +31,7 @@ import static no.nav.pensjon.selvbetjeningopptjening.util.Constants.NAV_CALL_ID;
 public class UttaksgradConsumer implements UttaksgradGetter, Pingable {
 
     private static final String PROVIDER = "PEN";
-    private static final String PATH = "/pen/api/";
+    private static final String PATH = "/api/";
     private static final String UTTAKSGRAD_SERVICE = "PROPEN3000 getUttaksgradForVedtak";
     private static final String UTTAKSGRAD_HISTORIKK_SERVICE = "PROPEN3001 getAlderSakUttaksgradhistorikkForPerson";
     private static final String PING_SERVICE = "PEN uttaksgrad ping";

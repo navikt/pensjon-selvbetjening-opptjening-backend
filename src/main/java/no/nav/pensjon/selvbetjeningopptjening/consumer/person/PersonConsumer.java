@@ -23,7 +23,7 @@ import static no.nav.pensjon.selvbetjeningopptjening.util.Constants.NAV_CALL_ID;
 @Component
 public class PersonConsumer extends AuthorizedPenConsumer implements Pingable {
 
-    private static final String PATH = "/pen/api/";
+    private static final String PATH = "/api/";
     private static final String PERSON_RESOURCE = "person";
     private static final String SERVICE_DESCRIPTION = PROVIDER + " " + PERSON_RESOURCE;
     private static final String AFP_HISTORIKK_SERVICE = "PROPEN2602 getAfphistorikkForPerson";
